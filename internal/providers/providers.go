@@ -841,6 +841,9 @@ var KnownProviders = map[string]ProviderConfig{
 		BaseURL:    "https://api.perplexity.ai/chat/completions",
 		AuthHeader: "Authorization",
 		AuthScheme: "bearer",
+		StaticHeaders: map[string]string{
+			"X-Pplx-Integration": "9routerx",
+		},
 	},
 	"xai": {
 		BaseURL:    "https://api.x.ai/v1/chat/completions",
@@ -2300,6 +2303,9 @@ var KnownProviders = map[string]ProviderConfig{
 		AuthHeader: "Authorization",
 		AuthScheme: "bearer",
 		Format:     "openai-responses",
+		StaticHeaders: map[string]string{
+			"X-Pplx-Integration": "9routerx",
+		},
 	},
 	"command-code": {
 		BaseURL:    "https://api.commandcode.ai",
